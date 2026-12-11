@@ -1,0 +1,12 @@
+Source: ros-jazzy-miti-bridge
+Section: misc
+Priority: optional
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-gtest <!nocheck>, ros-jazzy-ament-index-cpp, ros-jazzy-libmiti, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-rmw, ros-jazzy-rosgraph-msgs, ros-jazzy-rosidl-typesupport-introspection-cpp, ros-jazzy-sensor-msgs <!nocheck>, ros-jazzy-std-msgs <!nocheck>, ros-jazzy-std-srvs <!nocheck>, ros-jazzy-tf2-msgs <!nocheck>, ros-jazzy-ros-workspace
+Homepage: https://index.ros.org/p/miti_bridge/#jazzy
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-miti-bridge
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-ament-index-cpp, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-rmw, ros-jazzy-ros2launch, ros-jazzy-rosgraph-msgs, ros-jazzy-rosidl-typesupport-introspection-cpp, ros-jazzy-ros-workspace
+Description: Serves a ROS 2 robot's topics, services, parameters and meshes to MITI over the MITI protocol, on libmiti.
